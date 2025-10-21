@@ -1,0 +1,17 @@
+#N canvas 1159 150 703 592 12;
+#X obj 41 79 comport;
+#X msg 37 18 devices;
+#X msg 308 21 close;
+#X obj 28 139 pdchoco/slip_parse;
+#X obj 262 471 netsend -u -b;
+#X msg 348 381 disconnect;
+#X msg 457 382 connect 127.0.0.1 8001;
+#X text 71 -13 Code pour recevoir les données du M5Atom;
+#X msg 128 20 baud 115200 \, open 4;
+#X connect 0 0 3 0;
+#X connect 1 0 0 0;
+#X connect 2 0 0 0;
+#X connect 3 0 4 0;
+#X connect 5 0 4 0;
+#X connect 6 0 4 0;
+#X connect 8 0 0 0;
